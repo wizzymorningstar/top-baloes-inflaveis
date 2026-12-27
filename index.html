@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!--
+  Site de Produto — Top Balões Infláveis.
+  Ideia: O inflável gigante é a estrela de cada cena, trocando o mundo de cor no topo, viajando inclinado pela rolagem e pousando pronto para orçamento.
+  Pico (transição de impacto): O balão selecionado no topo viaja inclinado até a apresentação e, na seção seguinte, toda a linha salta por cima dos cartões coloridos.
+  Movimento-assinatura: "Monte o seu projeto" — toque nos acessórios reais (motor elétrico, ancoragem, gás hélio, layout) e veja cada peça cair sobre o inflável e entrar na seleção.
+  Teste sem ler: (1) Topo: vários formatos/cores de infláveis gigantes; (2) Apresentação: produto + motor + ancoragem; (3) Linha: 4 formatos saindo dos cartões; (4) Monte: peças caindo no inflável; (5) Por dentro: produto girando ao lado de fatos técnicos; (6) Fecho: linha reunida + pedido.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top Balões Infláveis — Transforme Seus Eventos com Infláveis Gigantes</title>
+  <meta name="description" content="Destaque sua marca com infláveis personalizados e de alta qualidade. Fabricação própria, entrega rápida em todo o Brasil e o mais em conta do mercado.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="preload" as="image" href="img/produto-1.png">
+</head>
+<body>
+
+<nav class="menu" aria-label="Principal">
+  <a class="marca" href="#topo">Top Balões</a>
+  <div class="menu-links">
+    <a href="#apresenta">Por que escolher</a>
+    <a href="#linha">A linha</a>
+    <a href="#monte">Monte o seu</a>
+    <a href="#destaque">Por dentro</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <a class="menu-selecao" href="#fecho">Sua seleção <b id="conta-selecao">0</b></a>
+  <a class="botao botao-acento" href="#fecho">Solicitar orçamento</a>
+</nav>
+
+<main>
+
+<!-- ============ CENA 1 — TOPO: palavra gigante, produto recortado na frente, a variante muda o mundo inteiro ============ -->
+<header class="topo" id="topo" data-variante="1">
+  <div class="topo-fundo" aria-hidden="true">
+    <div class="topo-brilho"></div>
+    <div class="palavra">INFLÁVEIS</div>
+
+    <!-- elementos reais flutuantes de cada variante: posicionados fora da área de leitura dos textos -->
+    <div class="flutuantes ativo" data-v="1">
+      <div class="flut f1" style="--d:24"><img src="img/extra-1.png" alt=""></div>
+      <div class="flut f2" style="--d:16"><img src="img/extra-2.png" alt=""></div>
+      <div class="flut f4" style="--d:10"><img src="img/extra-1.png" alt=""></div>
+    </div>
+    <div class="flutuantes" data-v="2">
+      <div class="flut f1" style="--d:24"><img src="img/extra-2.png" alt=""></div>
+      <div class="flut f2" style="--d:16"><img src="img/extra-1.png" alt=""></div>
+      <div class="flut f4" style="--d:10"><img src="img/extra-2.png" alt=""></div>
+    </div>
+    <div class="flutuantes" data-v="3">
+      <div class="flut f1" style="--d:24"><img src="img/extra-2.png" alt=""></div>
+      <div class="flut f2" style="--d:16"><img src="img/extra-4.png" alt=""></div>
+      <div class="flut f4" style="--d:10"><img src="img/extra-3.png" alt=""></div>
+    </div>
+    <div class="faixa-curva"></div>
+  </div>
+
+  <!-- vaga FORA do .topo-fundo: o balão viaja inclinado até a seção seguinte sem ser cortado -->
+  <div class="vaga" id="vaga">
+    <div class="viajante" id="viajante">
+      <img class="produto ativo" data-v="1" data-inteiro src="img/produto-1.png" alt="Balão de Teto inflável gigante nas cores azul royal, vermelho, branco e amarelo ouro">
+      <img class="produto" data-v="2" data-inteiro src="img/produto-2.png" alt="Réplica inflável gigante personalizada de produto nas cores vermelho e amarelo ouro">
+      <img class="produto" data-v="3" data-inteiro src="img/produto-3.png" alt="Blimp e Zepelim inflável promocional a gás hélio nas cores amarelo, azul, branco e vermelho">
+    </div>
+  </div>
+
+  <div class="topo-texto">
+    <h1 class="rotulo">Top Balões Infláveis <span>· fabricação própria</span></h1>
+    <div class="variante-textos">
+      <div class="variante-texto ativo" data-v="1">
+        <p class="variante-nome">Balão de Teto <em>gigante no evento</em></p>
+        <p class="variante-desc">Transforme Seus Eventos com Infláveis Gigantes que Encantam e Impactam! Entrega rápida e o mais em conta do mercado.</p>
+      </div>
+      <div class="variante-texto" data-v="2">
+        <p class="variante-nome">Réplica Gigante <em>com a sua marca</em></p>
+        <p class="variante-desc">Destaque sua marca com infláveis personalizados e de alta qualidade. Personalização completa em cores, formatos e tamanhos.</p>
+      </div>
+      <div class="variante-texto" data-v="3">
+        <p class="variante-nome">Blimp &amp; Zepelim <em>a gás hélio</em></p>
+        <p class="variante-desc">Modelos suspensos que utilizam gás hélio e não necessitam de motor contínuo. Visibilidade acima de feiras e ativações.</p>
+      </div>
+    </div>
+    <div class="topo-acoes">
+      <a class="botao botao-acento" href="#fecho">Solicite Seu Orçamento Agora</a>
+    </div>
+  </div>
+
+  <div class="topo-lado">
+    <p class="lado-titulo">Três formatos <br>pra começar</p>
+    <!-- cada botão muda o mundo inteiro de cor usando a paleta oficial da Top Balões -->
+    <div class="trocador" role="group" aria-label="Trocar o modelo em destaque">
+      <button type="button" data-v="1" data-cor="#0024AD" data-cor-luz="#2D5BFF" aria-pressed="true"><img src="img/produto-1.png" alt=""><span>Balão de Teto</span></button>
+      <button type="button" data-v="2" data-cor="#A50000" data-cor-luz="#E02B2B" aria-pressed="false"><img src="img/produto-2.png" alt=""><span>Réplica Gigante</span></button>
+      <button type="button" data-v="3" data-cor="#9C6500" data-cor-luz="#FFB000" aria-pressed="false"><img src="img/produto-3.png" alt=""><span>Blimp &amp; Zepelim</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CENA 2 — APRESENTAÇÃO: o balão viaja inclinado do topo e pousa aqui ============ -->
+<section class="apresenta" id="apresenta">
+  <div class="parada" id="parada-1" data-parada>
+    <img class="produto ativo" data-v="1" data-inteiro src="img/produto-1.png" alt="" loading="lazy">
+    <img class="produto" data-v="2" data-inteiro src="img/produto-2.png" alt="" loading="lazy">
+    <img class="produto" data-v="3" data-inteiro src="img/produto-3.png" alt="" loading="lazy">
+    <!-- prova visual sem texto: o motor elétrico e o kit de ancoragem real em volta do balão -->
+    <img class="em-volta e1" src="img/extra-1.png" alt="" loading="lazy" data-revela="crescer">
+    <img class="em-volta e2" src="img/extra-2.png" alt="" loading="lazy" data-revela="crescer" data-atraso="120">
+  </div>
+  <div class="apresenta-texto">
+    <h2 class="titulo" data-letras>Por Que Escolher a <em>Top Balões?</em></h2>
+    <p class="mao" data-revela="surgir" data-atraso="250">entrega garantida em todo Brasil</p>
+    <ul class="pontos">
+      <li data-revela="subir"><b>1</b><div><strong>Materiais de alta qualidade</strong><span>Infláveis feitos com materiais de alta qualidade.</span></div></li>
+      <li data-revela="subir" data-atraso="100"><b>2</b><div><strong>Entrega no prazo</strong><span>Garantimos que você receba seu pedido no prazo.</span></div></li>
+      <li data-revela="subir" data-atraso="200"><b>3</b><div><strong>Projetos únicos</strong><span>Projetos únicos que refletem a sua marca.</span></div></li>
+      <li data-revela="subir" data-atraso="300"><b>4</b><div><strong>Fabricação própria</strong><span>Controle total do processo para resultados perfeitos.</span></div></li>
+    </ul>
+    <div class="apresenta-acoes" data-revela="subir" data-atraso="360">
+      <a class="botao botao-acento" href="#fecho">Orçamento sem compromisso</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CENA 3 — A LINHA: cartões coloridos com cada inflável saindo por cima ============ -->
+<section class="linha" id="linha">
+  <div class="linha-topo">
+    <h2 class="titulo tinta" data-letras>A Solução de Marketing Que Sua <em>Marca Precisa!</em></h2>
+    <p class="mao mao-escura" data-revela="surgir" data-atraso="250">balões infláveis dos nossos clientes — toque no + pra guardar no pedido</p>
+    <p class="linha-desc" data-revela="subir" data-atraso="320">
+      Os infláveis promocionais atraem atenção e ampliam a visibilidade da sua marca, transformando ideias em experiências inesquecíveis. Ideais para eventos, promoções e ativações em todo o Brasil.
+    </p>
+  </div>
+  <div class="cartoes">
+    <article class="cartao" style="--cor:#0024AD">
+      <div class="cartao-produto">
+        <img src="img/produto-1.png" alt="Balão de Teto inflável gigante" data-inteiro loading="lazy">
+        <img class="solto" src="img/extra-2.png" alt="" aria-hidden="true" loading="lazy">
+      </div>
+      <p class="cartao-linha">Roof Top · Motor elétrico</p>
+      <h3>Balão de Teto</h3>
+      <p>Estrutura costurada de alto impacto visual para lajes, estacionamentos e fachadas.</p>
+      <button type="button" class="mais" data-item="Balão de Teto" aria-pressed="false" aria-label="Pôr Balão de Teto na seleção"></button>
+    </article>
+
+    <article class="cartao" style="--cor:#A50000">
+      <div class="cartao-produto">
+        <img src="img/produto-2.png" alt="Réplica inflável gigante de produto" data-inteiro loading="lazy">
+        <img class="solto" src="img/extra-1.png" alt="" aria-hidden="true" loading="lazy">
+      </div>
+      <p class="cartao-linha">Sob medida · Ponto de venda</p>
+      <h3>Réplica Gigante</h3>
+      <p>Personalização completa em cores, formatos e tamanhos alinhados à identidade visual da marca.</p>
+      <button type="button" class="mais" data-item="Réplica Gigante" aria-pressed="false" aria-label="Pôr Réplica Gigante na seleção"></button>
+    </article>
+
+    <article class="cartao" style="--cor:#9C6500">
+      <div class="cartao-produto">
+        <img src="img/produto-3.png" alt="Blimp e Zepelim inflável a gás hélio" data-inteiro loading="lazy">
+        <img class="solto" src="img/extra-2.png" alt="" aria-hidden="true" loading="lazy">
+      </div>
+      <p class="cartao-linha">Gás hélio · Sem motor contínuo</p>
+      <h3>Blimp &amp; Zepelim</h3>
+      <p>Flutua sobre feiras e eventos ao ar livre utilizando gás hélio, sem motor ligado o tempo todo.</p>
+      <button type="button" class="mais" data-item="Blimp & Zepelim" aria-pressed="false" aria-label="Pôr Blimp & Zepelim na seleção"></button>
+    </article>
+
+    <article class="cartao" style="--cor:#071C4F">
+      <div class="cartao-produto">
+        <img src="img/produto-4.png" alt="Portal inflável promocional para eventos" data-inteiro loading="lazy">
+        <img class="solto" src="img/extra-1.png" alt="" aria-hidden="true" loading="lazy">
+      </div>
+      <p class="cartao-linha">Eventos · Entrega em todo Brasil</p>
+      <h3>Portal Inflável</h3>
+      <p>Demarca entradas, largadas e ativações de marca com montagem rápida e transporte em sacola.</p>
+      <button type="button" class="mais" data-item="Portal Inflável" aria-pressed="false" aria-label="Pôr Portal Inflável na seleção"></button>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CENA 4 — MONTE O SEU PROJETO: toque nos itens e veja cair no inflável ============ -->
+<section class="monte" id="monte">
+  <div class="monte-palavra" aria-hidden="true"><span>PROJETO</span></div>
+  <div class="monte-grade">
+    <div class="monte-produto">
+      <div class="monte-zona" id="monte-zona" aria-hidden="true"></div>
+      <!-- acompanha a variante escolhida no topo (data-v) -->
+      <img class="ativo" data-v="1" src="img/produto-1.png" alt="Balão de Teto personalizado" data-inteiro loading="lazy">
+      <img data-v="2" src="img/produto-2.png" alt="Réplica Gigante personalizada" data-inteiro loading="lazy">
+      <img data-v="3" src="img/produto-3.png" alt="Blimp e Zepelim personalizado" data-inteiro loading="lazy">
+    </div>
+    <div class="monte-lado">
+      <h2 class="titulo tinta" data-letras>Monte o seu <em>projeto</em></h2>
+      <p class="mao mao-escura" data-revela="surgir" data-atraso="250">toque no que entra no seu inflável e veja cair</p>
+      <div class="opcoes" role="group" aria-label="Escolha o que incluir no projeto">
+        <button type="button" data-img="img/extra-1.png" data-nome="motor elétrico"><img src="img/extra-1.png" alt="" loading="lazy">Motor elétrico</button>
+        <button type="button" data-img="img/extra-2.png" data-nome="kit ancoragem"><img src="img/extra-2.png" alt="" loading="lazy">Kit ancoragem</button>
+        <button type="button" data-img="img/extra-3.png" data-nome="opção gás hélio"><img src="img/extra-3.png" alt="" loading="lazy">Opção gás hélio</button>
+        <button type="button" data-img="img/extra-4.png" data-nome="layout da sua marca"><img src="img/extra-4.png" alt="" loading="lazy">Layout da marca</button>
+      </div>
+      <p class="monte-resumo" aria-live="polite"><span>O seu projeto:</span> <b id="monte-texto" data-base="Balão de Teto">Balão de Teto, padrão</b></p>
+      <div class="monte-acoes">
+        <button type="button" class="botao botao-escuro" id="monte-guardar">Pôr na seleção</button>
+        <button type="button" class="botao botao-fio-escuro" id="monte-limpar">Começar de novo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CENA 5 — POR DENTRO: cena presa curta, fatos reais acendem com a rolagem ============ -->
+<section class="destaque" id="destaque" data-presa data-telas="2.5" data-etapas="4">
+  <div class="palco">
+    <div class="destaque-miolo">
+      <div class="destaque-texto">
+        <p class="cartao-linha">Como funciona na prática</p>
+        <h2 class="titulo">Entrega garantida <em>em todo Brasil!</em></h2>
+        <ul class="acende">
+          <li>Fabricação própria</li>
+          <li>Motor elétrico ou hélio</li>
+          <li>Ruído em torno de 80 dB</li>
+          <li>Cabe na sacola de transporte</li>
+        </ul>
+      </div>
+      <div class="destaque-produto">
+        <img src="img/produto-1.png" alt="Balão inflável promocional Top Balões" data-inteiro loading="lazy" data-gira>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ COMPLETO DA TOP BALÕES ============ -->
+<section class="faq-secao" id="faq" aria-labelledby="faq-titulo">
+  <div class="faq-miolo">
+    <div class="faq-topo">
+      <h2 class="titulo tinta" id="faq-titulo" data-letras>FAQ <em>dúvidas reais</em></h2>
+      <p class="mao mao-escura" data-revela="surgir" data-atraso="200">tudo explicado antes de fechar seu projeto</p>
+    </div>
+
+    <div class="faq-lista">
+      <details open>
+        <summary>Como funcionam os infláveis promocionais?</summary>
+        <p>Nossos infláveis são estruturas costuradas que permanecem cheias com o auxílio de um motor elétrico, que deve permanecer ligado durante o uso para manter a pressão interna adequada.</p>
+      </details>
+      <details>
+        <summary>Todos os infláveis precisam de motor ligado constantemente?</summary>
+        <p>A maioria dos infláveis requer que o motor permaneça ligado para manter a estrutura inflada. No entanto, modelos como Blimps e Zepelins utilizam gás hélio e não necessitam de motor contínuo.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo dura um inflável promocional?</summary>
+        <p>A durabilidade depende dos cuidados com o material. Com manutenção adequada, os infláveis podem durar vários anos.</p>
+      </details>
+      <details>
+        <summary>Quais cuidados são necessários na instalação dos infláveis?</summary>
+        <p>É importante seguir as instruções fornecidas, garantindo que o local seja adequado e que o inflável esteja devidamente ancorado para evitar acidentes.</p>
+      </details>
+      <details>
+        <summary>O que é um layout e como enviá-lo para produção?</summary>
+        <p>O layout é o design gráfico do inflável. Você pode nos enviar imagens e especificações para que possamos criar um projeto personalizado.</p>
+      </details>
+      <details>
+        <summary>Quais são as opções de personalização disponíveis?</summary>
+        <p>Oferecemos personalização completa em cores, formatos e tamanhos, alinhando o inflável à identidade visual da sua marca.</p>
+      </details>
+      <details>
+        <summary>Qual é o consumo energético dos infláveis?</summary>
+        <p>O consumo varia conforme o tamanho e o modelo do inflável. Nossos motores são eficientes, garantindo baixo consumo de energia.</p>
+      </details>
+      <details>
+        <summary>Os infláveis promocionais são barulhentos?</summary>
+        <p>O ruído dos infláveis é de aproximadamente 80 decibéis.</p>
+      </details>
+      <details>
+        <summary>Como devo guardar e armazenar meu inflável promocional?</summary>
+        <p>Após esvaziado, o inflável ocupa pouco espaço. Armazene-o em local seco e arejado, embalado em uma sacola de transporte. Se estiver molhado, seque-o antes de guardar.</p>
+      </details>
+    </div>
+
+    <p class="faq-nota">Para mais informações ou dúvidas específicas, entre em contato com nossa equipe. Estamos prontos para ajudar!</p>
+  </div>
+</section>
+
+<!-- ============ CENA 6 — FECHO: os produtos juntos, sua seleção e formulário direto com o fabricante ============ -->
+<section class="fecho" id="fecho">
+  <p class="selo-fecho" data-revela="surgir">Compre agora direto com o fabricante</p>
+  <h2 class="titulo" data-letras>Pronto para Começar? <em>Fale Conosco Agora!</em></h2>
+  <p class="fecho-sub" data-revela="subir" data-atraso="180">
+    Estamos aqui para tirar suas dúvidas e criar o projeto ideal para você. Entre em contato e veja como é fácil fazer parte do nosso time de clientes satisfeitos.
+  </p>
+
+  <div class="fecho-produtos">
+    <img src="img/produto-2.png" alt="Réplica Gigante" data-revela="subir" data-inteiro loading="lazy">
+    <img src="img/produto-1.png" alt="Balão de Teto" data-revela="subir" data-atraso="140" data-inteiro loading="lazy">
+    <img src="img/produto-3.png" alt="Blimp e Zepelim" data-revela="subir" data-atraso="280" data-inteiro loading="lazy">
+  </div>
+
+  <p class="fecho-selecao" id="fecho-selecao" aria-live="polite">Sua seleção está vazia. Toque no + de um modelo acima ou preencha o formulário abaixo.</p>
+
+  <div class="fecho-acoes">
+    <a class="botao botao-acento" id="fecho-whatsapp-direto" href="https://wa.me/5511942153341" target="_blank" rel="noopener">Falar no WhatsApp (11) 94215-3341</a>
+    <button type="button" class="botao botao-fio" id="copiar-selecao">Copiar minha seleção</button>
+  </div>
+
+  <div class="form-caixa" id="form">
+    <h3>COMPRE AGORA DIRETO COM O FABRICANTE</h3>
+    <form class="orcamento-form" id="quote-form" novalidate>
+      <div class="campo-duplo">
+        <div class="campo">
+          <label for="form-field-name">Nome</label>
+          <input id="form-field-name" name="name" type="text" autocomplete="name" placeholder="Nome:">
+        </div>
+        <div class="campo">
+          <label for="form-field-email">E-mail</label>
+          <input id="form-field-email" name="email" type="email" autocomplete="email" placeholder="E-mail" required>
+        </div>
+      </div>
+      <div class="campo-duplo">
+        <div class="campo">
+          <label for="form-field-whatsapp">WhatsApp</label>
+          <input id="form-field-whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="WhatsApp">
+        </div>
+        <div class="campo">
+          <label for="form-field-message">Mensagem</label>
+          <input id="form-field-message" name="message" type="text" placeholder="Mensagem sobre formato, cor ou evento">
+        </div>
+      </div>
+      <p class="form-erro" id="form-error" role="alert" hidden></p>
+      <div class="form-botoes">
+        <button type="submit" class="botao botao-acento">Enviar pedido no WhatsApp</button>
+      </div>
+    </form>
+
+    <div class="rascunho" id="draft-box" hidden tabindex="-1">
+      <pre id="draft-text"></pre>
+      <div class="rascunho-acoes">
+        <a class="botao botao-acento" id="wa-send-btn" href="https://wa.me/5511942153341" target="_blank" rel="noopener">Abrir no WhatsApp (11) 94215-3341</a>
+        <button type="button" class="botao botao-fio" id="copy-draft-btn">Copiar texto</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-colunas">
+    <div>
+      <p class="marca">Top Balões Infláveis</p>
+      <p>Aceitamos várias formas de pagamento. Entregamos em todo Brasil.</p>
+      <a class="rodape-tel" href="tel:+5511942153341">(11) 94215-3341</a>
+    </div>
+    <div>
+      <h3>Modelos e Redes</h3>
+      <a href="#linha">Balão de Teto</a>
+      <a href="#linha">Réplica Gigante</a>
+      <a href="#linha">Blimp &amp; Zepelim</a>
+      <a href="#linha">Portal Inflável</a>
+      <a href="https://www.instagram.com/topbaloesinflaveis/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/TOPBALOES/?locale=pt_BR" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div>
+      <h3>Aviso</h3>
+      <p class="aviso">Site conceito criado para demonstração com base nas informações de topbaloesinflaveis.com.br. Imagens de produto ilustrativas geradas em estúdio com IA.</p>
+    </div>
+  </div>
+  <div class="rodape-palavra" aria-hidden="true">TOP BALÕES</div>
+</footer>
+
+<div class="recado" id="recado" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
